@@ -12,7 +12,7 @@ Figma file: (paste your link here)
 - A sign-up window for joining the club
 
 ## Screenshots
-![Desktop]([Desktop – Home.png])
-![Mobile]([Mobile – Home.png])
+![Desktop](Desktop – Home.png)
+![Mobile](Mobile – Home.png)
 
 Made with Figma.
