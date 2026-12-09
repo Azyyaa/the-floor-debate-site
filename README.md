@@ -1,1 +1,18 @@
-# the-floor-debate-site
+# The Floor: Debate Club Website
+
+This is a website design I made in Figma for a debate club.
+It has a desktop version and a mobile version.
+
+Figma file: (paste your link here)
+
+## What's in it
+- Home page with a hero section, club info, a chart of popular topics, speakers, and member reviews
+- Mobile version with a menu
+- Buttons and cards that change when you hover over them
+- A sign-up window for joining the club
+
+## Screenshots
+![Desktop](desktop.png)
+![Mobile](mobile.png)
+
+Made with Figma.
