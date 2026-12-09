@@ -3,7 +3,7 @@
 This is a website design I made in Figma for a debate club.
 It has a desktop version and a mobile version.
 
-Figma file: (paste your link here)
+Figma file: ([here](https://www.figma.com/design/PT8941ovNSoj1CDZg328Do/The-Floor---Debate-site?node-id=2019-199&t=mzXKb7G5YMqCu0Va-1))
 
 ## What's in it
 - Home page with a hero section, club info, a chart of popular topics, speakers, and member reviews
